@@ -1,11 +1,11 @@
 package br.com.alinef.example.controller.request;
 
-public class CreateArtistRequest {
-    String name;
-    int debutYear;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
 
-    public CreateArtistRequest(String name, int debutYear) {
-        this.name = name;
-        this.debutYear = debutYear;
-    }
+@AllArgsConstructor
+@Getter
+public class CreateArtistRequest {
+    private String name;
+    private int debutYear;
 }
